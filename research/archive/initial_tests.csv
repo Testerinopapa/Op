@@ -1,0 +1,19 @@
+rule,sample,wins,losses,void_ties,entries,win_rate_excluding_ties_pct,expected_payout_model_net_per_entry_pct
+Random,first_half,582,623,232,1437,48.3,-10.95
+Random,second_half,624,659,156,1439,48.64,-11.1
+Always up,first_half,599,606,232,1437,49.71,-8.82
+Always up,second_half,620,663,156,1439,48.32,-11.61
+Always down,first_half,606,599,232,1437,50.29,-7.95
+Always down,second_half,663,620,156,1439,51.68,-6.23
+Momentum 5s,first_half,347,400,133,880,46.45,-13.91
+Momentum 5s,second_half,398,504,110,1012,44.12,-18.34
+Reversal 5s,first_half,400,347,133,880,53.55,-3.07
+Reversal 5s,second_half,504,398,110,1012,55.88,0.51
+Momentum 15s,first_half,444,452,183,1079,49.55,-8.97
+Momentum 15s,second_half,503,545,119,1167,48.0,-12.22
+Reversal 15s,first_half,452,444,183,1079,50.45,-7.64
+Reversal 15s,second_half,545,503,119,1167,52.0,-5.74
+Momentum 60s,first_half,541,517,202,1260,51.13,-6.68
+Momentum 60s,second_half,585,602,138,1325,49.28,-10.11
+Reversal 60s,first_half,517,541,202,1260,48.87,-10.11
+Reversal 60s,second_half,602,585,138,1325,50.72,-7.8
