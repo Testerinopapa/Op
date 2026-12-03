@@ -1,0 +1,32 @@
+name: Synthetic sensitivity sweep
+on:
+  push:
+    paths:
+      - 'research/sensitivity*.py'
+      - 'research/phase2.py'
+      - 'research/analyze.py'
+      - 'research/*requirements.txt'
+      - '.github/workflows/sensitivity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sensitivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: |
+            research/requirements.txt
+            research/phase2_requirements.txt
+      - run: python -m pip install -r research/phase2_requirements.txt
+      - run: python research/sensitivity_tests.py
+      - run: python research/sensitivity.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-sensitivity
+          path: results/sensitivity/
