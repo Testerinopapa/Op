@@ -1,0 +1,2 @@
+-r requirements.txt
+synforecast==0.2.0
